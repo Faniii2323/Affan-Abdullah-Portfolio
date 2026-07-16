@@ -11,7 +11,7 @@ export const experience = [
     number: "02",
     role: "Data Analyst Intern",
     dates: "Jul 2026 - Sept 2026",
-    company: "Inspire GOC (Pvt.) Ltd. | PTCL/Ufone Project",
+    company: "Inspire GOC (Pvt.) Ltd. | PTCL/Ufone Project | Onsite, Islamabad",
     bullets: [
       "Analyze and clean data obtained from databases, APIs, and spreadsheets.",
       "Work with SQL, Excel, Power BI, and Tableau.",
